@@ -5,5 +5,49 @@
 }
 .header{
     font-family:Arial, Helvetica, sans-serif;
-    font-size:250px;
+    font-size:20px;
+    text-decoration:italic;
+    color:#54ce5e;
+    align-items:center;
+    margin-bottom:33px;
+}
+body{
+    background-color:#2097ac;
+    padding:23px;
+    margin-top:44px;
+    margin-bottom:67px;
+}
+.anime-list{
+    display:flex;
+    object-fit:cover;
+    size:44px;
+    margin-right:20px;
+}
+.anime-list img{
+    width:150px;
+    height:250px;
+}
+.div h2{
+    font-size:33px;
+}
+.anime-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 20px; 
+  max-width: 1000px;
+  margin: 0 auto; 
+  padding: 20px;
+}
+.anime-list img:hover{
+    color:rgb(30, 32, 32);
+}
+.anime-list h2{
+    font-size:33px;
+    display:grid;
+    text-align:left;
+    color:black;
+    grid-template-columns:repeat(3, fr);
+}
+.one-piece{
+    color:red;
 }
