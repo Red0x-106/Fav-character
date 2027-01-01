@@ -4,6 +4,9 @@ A small website where I list my favorite main characters from different anime.
 
 I made this project myself using HTML. I picked the characters and added their images and anime names.
 
+![Uploading image.png…]()
+
+
 ## Characters
 
 - Monkey D. Luffy - One Piece
