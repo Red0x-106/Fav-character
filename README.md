@@ -4,7 +4,8 @@ A small website where I list my favorite main characters from different anime.
 
 I made this project myself using HTML. I picked the characters and added their images and anime names.
 
-![Uploading image.png…]()
+<img width="1364" height="680" alt="image" src="https://github.com/user-attachments/assets/a7ed1049-0c47-4ae9-bf65-89455d571dba" />
+
 
 
 ## Characters
